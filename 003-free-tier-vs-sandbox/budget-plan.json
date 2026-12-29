@@ -1,0 +1,44 @@
+{
+  "schema": "hol-b11-budget-plan-v1",
+  "description": "Reference AWS Budgets monthly cost budget used in lesson 003. Placeholder account ID and placeholder e-mail only; never store a real account ID or real e-mail here.",
+  "accountId": "<ACCOUNT_ID>",
+  "budget": {
+    "BudgetName": "hol-b11-monthly-budget",
+    "BudgetLimit": {
+      "Amount": "5",
+      "Unit": "USD"
+    },
+    "TimeUnit": "MONTHLY",
+    "BudgetType": "COST"
+  },
+  "notificationsWithSubscribers": [
+    {
+      "Notification": {
+        "NotificationType": "ACTUAL",
+        "ComparisonOperator": "GREATER_THAN",
+        "Threshold": 80,
+        "ThresholdType": "PERCENTAGE"
+      },
+      "Subscribers": [
+        {
+          "SubscriptionType": "EMAIL",
+          "Address": "hol-b11-demo@example.com"
+        }
+      ]
+    },
+    {
+      "Notification": {
+        "NotificationType": "FORECASTED",
+        "ComparisonOperator": "GREATER_THAN",
+        "Threshold": 100,
+        "ThresholdType": "PERCENTAGE"
+      },
+      "Subscribers": [
+        {
+          "SubscriptionType": "EMAIL",
+          "Address": "hol-b11-demo@example.com"
+        }
+      ]
+    }
+  ]
+}

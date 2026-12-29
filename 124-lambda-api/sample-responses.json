@@ -1,0 +1,41 @@
+{
+  "get": {
+    "request": "https://<API_ID>.execute-api.ap-northeast-1.amazonaws.com/prod/helloworld?name=Alex&city=Tokyo",
+    "status": 200,
+    "body": {
+      "message": "Good day, Alex of Tokyo.",
+      "input": {
+        "queryStringParameters": {
+          "name": "Alex",
+          "city": "Tokyo"
+        },
+        "headers": "<echoed request headers>",
+        "body": {}
+      }
+    }
+  },
+  "post": {
+    "request": "https://<API_ID>.execute-api.ap-northeast-1.amazonaws.com/prod/helloworld?name=Alex&city=Tokyo",
+    "request_headers": {
+      "content-type": "application/json",
+      "day": "Saturday"
+    },
+    "request_body": {
+      "time": "morning"
+    },
+    "status": 200,
+    "body": {
+      "message": "Good morning, Alex of Tokyo. Happy Saturday!",
+      "input": {
+        "queryStringParameters": {
+          "name": "Alex",
+          "city": "Tokyo"
+        },
+        "headers": "<echoed request headers>",
+        "body": {
+          "time": "morning"
+        }
+      }
+    }
+  }
+}

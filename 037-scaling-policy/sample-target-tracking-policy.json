@@ -1,0 +1,14 @@
+{
+  "PolicyName": "hol-asg-target-tracking",
+  "PolicyType": "TargetTrackingScaling",
+  "EstimatedInstanceWarmup": 300,
+  "TargetTrackingConfiguration": {
+    "TargetValue": 50,
+    "PredefinedMetricSpecification": {
+      "PredefinedMetricType": "ALBRequestCountPerTarget",
+      "ResourceLabel": "<LOAD_BALANCER_NAME>/<LOAD_BALANCER_ID>/<TARGET_GROUP_NAME>/<TARGET_GROUP_ID>"
+    },
+    "DisableScaleIn": false
+  },
+  "note": "控制台创建目标跟踪策略时只需选：应用负载均衡器 → 请求计数/目标 → 目标组 → 目标值 50；ResourceLabel 由控制台自动填充，此文件仅作参数对照。"
+}

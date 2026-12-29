@@ -1,0 +1,55 @@
+{
+  "Version": "2012-10-17",
+  "Id": "hol-demo-kms-key-policy",
+  "Statement": [
+    {
+      "Sid": "AllowKeyAdministration",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "<YOUR_IAM_USER_OR_ROLE_ARN>"
+      },
+      "Action": [
+        "kms:Create*",
+        "kms:Describe*",
+        "kms:Enable*",
+        "kms:List*",
+        "kms:Put*",
+        "kms:Update*",
+        "kms:Revoke*",
+        "kms:Disable*",
+        "kms:Get*",
+        "kms:Delete*",
+        "kms:TagResource",
+        "kms:UntagResource",
+        "kms:ScheduleKeyDeletion",
+        "kms:CancelKeyDeletion"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "RestrictKeyUsageToEC2AndRDS",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "<YOUR_IAM_USER_OR_ROLE_ARN>"
+      },
+      "Action": [
+        "kms:Encrypt",
+        "kms:Decrypt",
+        "kms:ReEncrypt*",
+        "kms:GenerateDataKey*",
+        "kms:CreateGrant",
+        "kms:ListGrants",
+        "kms:DescribeKey"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "kms:ViaService": [
+            "ec2.<YOUR_REGION>.<AWS_SERVICE_DOMAIN_SUFFIX>",
+            "rds.<YOUR_REGION>.<AWS_SERVICE_DOMAIN_SUFFIX>"
+          ]
+        }
+      }
+    }
+  ]
+}

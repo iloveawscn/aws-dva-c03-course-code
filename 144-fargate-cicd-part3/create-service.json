@@ -1,0 +1,31 @@
+{
+  "taskDefinition": "<TASK_FAMILY_REVISION>",
+  "cluster": "hol-fg-cluster",
+  "serviceName": "hol-fg-service",
+  "loadBalancers": [
+    {
+      "targetGroupArn": "<BLUE_TG_ARN>",
+      "containerName": "sample-website",
+      "containerPort": 80
+    }
+  ],
+  "desiredCount": 1,
+  "launchType": "FARGATE",
+  "schedulingStrategy": "REPLICA",
+  "deploymentController": {
+    "type": "CODE_DEPLOY"
+  },
+  "healthCheckGracePeriodSeconds": 60,
+  "networkConfiguration": {
+    "awsvpcConfiguration": {
+      "subnets": [
+        "<SUBNET_1>",
+        "<SUBNET_2>"
+      ],
+      "securityGroups": [
+        "<TASK_SG_ID>"
+      ],
+      "assignPublicIp": "ENABLED"
+    }
+  }
+}

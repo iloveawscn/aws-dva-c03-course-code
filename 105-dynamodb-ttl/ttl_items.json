@@ -1,0 +1,5 @@
+[
+  {"id": {"S": "user-01"}, "name": {"S": "demo user 01"}},
+  {"id": {"S": "user-02"}, "name": {"S": "demo user 02"}},
+  {"id": {"S": "user-11"}, "name": {"S": "demo user 11"}}
+]

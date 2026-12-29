@@ -1,0 +1,27 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "[install] runtime ready"
+      - ls -la
+  pre_build:
+    commands:
+      - echo "[pre_build] checking buildspec file"
+      - test -f buildspec.yml
+      - echo "[pre_build] buildspec.yml found"
+  build:
+    commands:
+      - echo "[build] checking production marker"
+      - test -f production.txt
+      - echo "[build] production.txt found, build validation passed"
+  post_build:
+    commands:
+      - echo "[post_build] listing workspace files"
+      - ls -la
+
+artifacts:
+  files:
+    - index.html
+    - production.txt
+    - buildspec.yml

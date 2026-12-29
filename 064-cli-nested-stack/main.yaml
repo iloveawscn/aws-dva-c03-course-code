@@ -1,0 +1,33 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Batch 11 nested stack parent template (hol-b11-nested). Replace <TEMPLATE_BASE_URL> with the HTTPS URL of the S3 bucket that stores the three child templates.
+
+Resources:
+  VPCStack:
+    Type: AWS::CloudFormation::Stack
+    Properties:
+      TemplateURL: <TEMPLATE_BASE_URL>/vpc.yaml
+
+  SubnetOneStack:
+    Type: AWS::CloudFormation::Stack
+    Properties:
+      TemplateURL: <TEMPLATE_BASE_URL>/subnet-one.yaml
+      Parameters:
+        VpcId: !GetAtt VPCStack.Outputs.VpcId
+
+  SubnetTwoStack:
+    Type: AWS::CloudFormation::Stack
+    Properties:
+      TemplateURL: <TEMPLATE_BASE_URL>/subnet-two.yaml
+      Parameters:
+        VpcId: !GetAtt VPCStack.Outputs.VpcId
+
+Outputs:
+  VPCStackOutputVpcId:
+    Description: VPC ID exported by the nested VPC stack
+    Value: !GetAtt VPCStack.Outputs.VpcId
+  SubnetOneId:
+    Description: Subnet One ID exported by the nested subnet stack
+    Value: !GetAtt SubnetOneStack.Outputs.SubnetOneId
+  SubnetTwoId:
+    Description: Subnet Two ID exported by the nested subnet stack
+    Value: !GetAtt SubnetTwoStack.Outputs.SubnetTwoId

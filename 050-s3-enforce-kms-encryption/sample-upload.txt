@@ -1,0 +1,3 @@
+KMS enforcement demo test file
+Brand: 顶云AWS爱好者
+Purpose: S3 default SSE-S3 upload should be denied; SSE-KMS upload should succeed.

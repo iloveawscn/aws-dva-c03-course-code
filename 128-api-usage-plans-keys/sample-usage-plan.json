@@ -1,0 +1,23 @@
+{
+  "api": "usage-demo-api",
+  "basic-plan": {
+    "name": "basic-plan",
+    "api_key": "demo-customer-a",
+    "api_key_value_demo": "demo-customer-a-key-2026",
+    "stage": "prod",
+    "throttle_rate_per_second": 10,
+    "throttle_burst": 20,
+    "quota_limit": 1000,
+    "quota_period": "DAY"
+  },
+  "platinum-plan": {
+    "name": "platinum-plan",
+    "api_key": "demo-customer-b",
+    "api_key_value_demo": "demo-customer-b-key-2026",
+    "stage": "platinum",
+    "throttle_rate_per_second": 50,
+    "throttle_burst": 100,
+    "quota_limit": 10000,
+    "quota_period": "MONTH"
+  }
+}

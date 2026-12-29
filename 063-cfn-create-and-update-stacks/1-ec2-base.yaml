@@ -1,0 +1,54 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: HOL demo base stack - EC2 instance and security group with latest Amazon Linux 2023 AMI via SSM parameter
+
+Parameters:
+  LatestAmiId:
+    Type: 'AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>'
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64
+    Description: Latest Amazon Linux 2023 AMI ID resolved by region from SSM public parameter
+
+Resources:
+  InstanceSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Allow SSH access for HOL demo
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 22
+          ToPort: 22
+          CidrIp: 0.0.0.0/0
+      Tags:
+        - Key: Name
+          Value: hol-cfn-demo-sg
+
+  MyInstance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId:
+        Ref: LatestAmiId
+      InstanceType: t3.micro
+      SecurityGroupIds:
+        - Ref: InstanceSecurityGroup
+      Tags:
+        - Key: Name
+          Value: hol-cfn-demo-instance
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          echo "hol-cfn-demo ready" > /var/tmp/hol-cfn-demo.txt
+
+Outputs:
+  InstanceId:
+    Description: EC2 instance ID
+    Value:
+      Ref: MyInstance
+  PublicIp:
+    Description: Public IPv4 address of the instance
+    Value:
+      Fn::GetAtt:
+        - MyInstance
+        - PublicIp
+  SecurityGroupId:
+    Description: Security group ID
+    Value:
+      Ref: InstanceSecurityGroup

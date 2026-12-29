@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Id": "hol-s3-event-notification-sns-policy",
+  "Statement": [
+    {
+      "Sid": "AllowS3BucketToPublishToTopic",
+      "Effect": "Allow",
+      "Principal": {
+        "Service": "<S3_SERVICE_PRINCIPAL>"
+      },
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:<YOUR_REGION>:<YOUR_ACCOUNT_ID>:<YOUR_TOPIC_NAME>",
+      "Condition": {
+        "ArnLike": {
+          "aws:SourceArn": "arn:aws:s3:::<YOUR_BUCKET_NAME>"
+        },
+        "StringEquals": {
+          "aws:SourceAccount": "<YOUR_ACCOUNT_ID>"
+        }
+      }
+    }
+  ]
+}

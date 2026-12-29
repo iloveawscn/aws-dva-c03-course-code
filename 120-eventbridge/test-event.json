@@ -1,0 +1,9 @@
+{
+  "source": "demo.orders",
+  "detail-type": "Order Placed",
+  "detail": {
+    "orderId": "order-1001",
+    "status": "created",
+    "amount": 99
+  }
+}

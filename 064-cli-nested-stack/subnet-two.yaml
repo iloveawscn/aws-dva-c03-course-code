@@ -1,0 +1,24 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Batch 11 nested stack child template - Subnet Two (hol-b11-nested)
+
+Parameters:
+  VpcId:
+    Type: String
+    Description: VPC ID passed from the parent nested stack
+
+Resources:
+  SubnetTwo:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VpcId
+      AvailabilityZone: !Select [1, !GetAZs '']
+      CidrBlock: 10.0.2.0/24
+      MapPublicIpOnLaunch: false
+      Tags:
+        - Key: Name
+          Value: hol-b11-nested-subnet-two
+
+Outputs:
+  SubnetTwoId:
+    Description: Subnet Two ID
+    Value: !Ref SubnetTwo

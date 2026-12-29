@@ -1,0 +1,59 @@
+{
+  "Comment": "Minimal demo state machine: Pass, Choice, Wait, Parallel and Fail states.",
+  "StartAt": "Init",
+  "States": {
+    "Init": {
+      "Type": "Pass",
+      "Next": "Check"
+    },
+    "Check": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.approved",
+          "BooleanEquals": true,
+          "Next": "Pause"
+        }
+      ],
+      "Default": "Reject"
+    },
+    "Pause": {
+      "Type": "Wait",
+      "Seconds": 3,
+      "Next": "FanOut"
+    },
+    "FanOut": {
+      "Type": "Parallel",
+      "Branches": [
+        {
+          "StartAt": "BranchA",
+          "States": {
+            "BranchA": {
+              "Type": "Pass",
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "BranchB",
+          "States": {
+            "BranchB": {
+              "Type": "Pass",
+              "End": true
+            }
+          }
+        }
+      ],
+      "Next": "Done"
+    },
+    "Done": {
+      "Type": "Pass",
+      "End": true
+    },
+    "Reject": {
+      "Type": "Fail",
+      "Error": "Rejected",
+      "Cause": "approved is not true"
+    }
+  }
+}

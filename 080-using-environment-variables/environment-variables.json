@@ -1,0 +1,8 @@
+{
+  "_comment": "080 演示环境变量清单。全部为演示假值，与课程演示一致；变量总和上限 4 KB。",
+  "variables": [
+    {"key": "DB_HOST", "value": "my-rds-demo.cluster-internal.example", "encrypted_individually": false},
+    {"key": "DB_USER", "value": "demo_user", "encrypted_individually": false},
+    {"key": "DB_PASS", "value": "fake-password-123", "encrypted_individually": true}
+  ]
+}

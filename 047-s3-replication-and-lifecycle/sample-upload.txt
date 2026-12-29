@@ -1,0 +1,3 @@
+S3 replication and lifecycle demo test file
+Brand: 顶云AWS爱好者
+Purpose: upload this file to the Tokyo source bucket and verify cross-region replication to Singapore.

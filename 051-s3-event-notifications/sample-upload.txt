@@ -1,0 +1,3 @@
+S3 event notification demo test file
+Brand: 顶云AWS爱好者
+Purpose: uploading this file triggers an ObjectCreated:Put event delivered through SNS to SQS.

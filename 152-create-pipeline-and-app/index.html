@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodePipeline Static Site Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e8f7ee 0%, #f4fbf6 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #123524;
+    }
+    .card {
+      width: min(680px, 88vw);
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 48px 52px;
+      box-shadow: 0 22px 60px rgba(16, 84, 48, 0.16);
+      border: 1px solid #cfe8d8;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: #0f7a4d;
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    h1 { margin: 26px 0 12px; font-size: 34px; line-height: 1.3; }
+    p { margin: 10px 0; font-size: 17px; line-height: 1.7; color: #2b5540; }
+    .meta {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px dashed #b8dcc8;
+      font-size: 14px;
+      color: #4d7762;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">VERSION: v1</span>
+    <h1>CodePipeline static site demo</h1>
+    <p>This page was pulled from a GitHub private repository by the source stage and deployed to Amazon S3 by the deploy stage.</p>
+    <p>No build stage yet — the next stage adds AWS CodeBuild and a manual approval step.</p>
+    <div class="meta">Source stage: GitHub via GitHub App connection · Deploy stage: Amazon S3 (extract files before deploy) · Pipeline type: V2</div>
+  </main>
+</body>
+</html>

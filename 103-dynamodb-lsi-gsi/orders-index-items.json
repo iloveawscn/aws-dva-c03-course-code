@@ -1,0 +1,160 @@
+{
+    "OrdersIndexLab": [
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-ava"},
+                    "order_date": {"S": "2026-01-05T09:30:00Z"},
+                    "order_id": {"S": "ORD-2001"},
+                    "category": {"S": "Smartphone"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "3999.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-ava"},
+                    "order_date": {"S": "2026-02-14T18:05:00Z"},
+                    "order_id": {"S": "ORD-2042"},
+                    "category": {"S": "Headphones"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "1299.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-ava"},
+                    "order_date": {"S": "2026-03-02T11:47:00Z"},
+                    "order_id": {"S": "ORD-2077"},
+                    "category": {"S": "Coffee Mug"},
+                    "qty": {"N": "2"},
+                    "total_amount": {"N": "79.00"},
+                    "status": {"S": "SHIPPED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-ava"},
+                    "order_date": {"S": "2026-04-18T20:12:00Z"},
+                    "order_id": {"S": "ORD-2105"},
+                    "category": {"S": "Backpack"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "459.00"},
+                    "status": {"S": "PENDING"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-liam"},
+                    "order_date": {"S": "2026-01-22T14:21:00Z"},
+                    "order_id": {"S": "ORD-2008"},
+                    "category": {"S": "Laptop"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "7999.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-liam"},
+                    "order_date": {"S": "2026-03-29T08:56:00Z"},
+                    "order_id": {"S": "ORD-2090"},
+                    "category": {"S": "Keyboard"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "499.00"},
+                    "status": {"S": "SHIPPED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-mia"},
+                    "order_date": {"S": "2026-02-03T10:02:00Z"},
+                    "order_id": {"S": "ORD-2019"},
+                    "category": {"S": "Watch"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "2599.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-mia"},
+                    "order_date": {"S": "2026-04-05T07:25:00Z"},
+                    "order_id": {"S": "ORD-2099"},
+                    "category": {"S": "Umbrella"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "99.00"},
+                    "status": {"S": "PENDING"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-noah"},
+                    "order_date": {"S": "2026-01-30T16:40:00Z"},
+                    "order_id": {"S": "ORD-2012"},
+                    "category": {"S": "Desk Lamp"},
+                    "qty": {"N": "2"},
+                    "total_amount": {"N": "199.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-noah"},
+                    "order_date": {"S": "2026-04-01T12:18:00Z"},
+                    "order_id": {"S": "ORD-2096"},
+                    "category": {"S": "Water Bottle"},
+                    "qty": {"N": "4"},
+                    "total_amount": {"N": "89.00"},
+                    "status": {"S": "SHIPPED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-zoe"},
+                    "order_date": {"S": "2026-02-20T09:15:00Z"},
+                    "order_id": {"S": "ORD-2027"},
+                    "category": {"S": "Sneakers"},
+                    "qty": {"N": "1"},
+                    "total_amount": {"N": "899.00"},
+                    "status": {"S": "DELIVERED"}
+                }
+            }
+        },
+        {
+            "PutRequest": {
+                "Item": {
+                    "customer_id": {"S": "cust-zoe"},
+                    "order_date": {"S": "2026-03-11T17:33:00Z"},
+                    "order_id": {"S": "ORD-2082"},
+                    "category": {"S": "T-Shirt"},
+                    "qty": {"N": "3"},
+                    "total_amount": {"N": "129.00"},
+                    "status": {"S": "CANCELLED"}
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,904 @@
+{
+  "schema_version": "course-code-manifest-v1",
+  "brand": "顶云AWS爱好者",
+  "lesson_count": 58,
+  "produced_hol_count": 58,
+  "lessons": [
+    {
+      "lesson_code": "003",
+      "slug": "free-tier-vs-sandbox",
+      "lesson_name": "实操：免费额度与沙盒环境",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "budget-plan.json",
+        "commands.sh"
+      ],
+      "notes": "月度预算 JSON 模板与 AWS CLI 预算创建/核查/清理命令。"
+    },
+    {
+      "lesson_code": "011",
+      "slug": "setup-mfa",
+      "lesson_name": "实操：配置多因素认证 MFA",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "mfa-device-types.md"
+      ],
+      "notes": "MFA 设备类型对比说明与 CLI 清理参考命令。"
+    },
+    {
+      "lesson_code": "016",
+      "slug": "aws-cli",
+      "lesson_name": "实操：安装 AWS CLI",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "awscli-install-commands.sh",
+        "cleanup.sh"
+      ],
+      "notes": "Amazon Linux 2023 / Ubuntu 安装 AWS CLI、版本校验与实例清理脚本。"
+    },
+    {
+      "lesson_code": "017",
+      "slug": "aws-cli-credentials",
+      "lesson_name": "实操：配置 AWS CLI 凭证",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "aws-configure-commands.sh",
+        "cleanup.sh",
+        "sample-credentials.template"
+      ],
+      "notes": "aws configure 配置命令、脱敏凭证模板与演示密钥/实例清理脚本。"
+    },
+    {
+      "lesson_code": "018",
+      "slug": "aws-cli-overview",
+      "lesson_name": "实操：AWS CLI 使用概览",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "cli-commands.sh",
+        "sample-upload.txt"
+      ],
+      "notes": "AWS CLI 高频命令清单、S3 验证文件与清理脚本。"
+    },
+    {
+      "lesson_code": "019",
+      "slug": "cli-iam-role",
+      "lesson_name": "实操：CLI 承担 IAM 角色",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "assume-role-trust-policy.json",
+        "cleanup.sh",
+        "cli-commands.sh",
+        "demo-user-assume-policy.json",
+        "hol-cli-assume.config"
+      ],
+      "notes": "IAM Role 信任策略模板、CLI Profile 配置与清理脚本。"
+    },
+    {
+      "lesson_code": "024",
+      "slug": "create-custom-vpc",
+      "lesson_name": "实操：创建自定义 VPC",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "custom-vpc-params.md"
+      ],
+      "notes": "「仅 VPC」手动建网参数清单（零 NAT 网关）与复现清理说明。"
+    },
+    {
+      "lesson_code": "026",
+      "slug": "ebs",
+      "lesson_name": "实操：创建并挂载 EBS 卷",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "ebs-lab-commands.sh"
+      ],
+      "notes": "EBS 创建/挂载/快照/跨区复制命令与清理脚本。"
+    },
+    {
+      "lesson_code": "028",
+      "slug": "efs",
+      "lesson_name": "实操：创建 EFS 文件系统",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "mount-efs-utils.sh",
+        "mount-nfs.sh"
+      ],
+      "notes": "EFS 跨可用区挂载脚本与清理脚本。"
+    },
+    {
+      "lesson_code": "030",
+      "slug": "user-data-metadata",
+      "lesson_name": "实操：使用 User Data 与 Metadata",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "metadata-commands.sh",
+        "user-data-web.sh"
+      ],
+      "notes": "EC2 User Data 引导脚本、IMDSv2 实例元数据查询命令与清理脚本。"
+    },
+    {
+      "lesson_code": "032",
+      "slug": "access-keys-and-iam-roles",
+      "lesson_name": "实操：访问密钥与 IAM 角色练习",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "trust-policy-ec2.json"
+      ],
+      "notes": "EC2 实例内访问密钥 vs IAM 角色对比命令、信任策略模板与清理脚本。"
+    },
+    {
+      "lesson_code": "037",
+      "slug": "scaling-policy",
+      "lesson_name": "实操：创建扩展策略",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "generate-load.sh",
+        "sample-target-tracking-policy.json"
+      ],
+      "notes": "ALB + ASG 扩缩容压力测试脚本与清理脚本。"
+    },
+    {
+      "lesson_code": "038",
+      "slug": "cli-asg-and-alb",
+      "lesson_name": "实操：CLI 创建 ASG 与 ALB",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "user-data.sh"
+      ],
+      "notes": "AWS CLI 创建启动模板/ASG/ALB 命令清单与 IMDSv2 user-data.sh。"
+    },
+    {
+      "lesson_code": "047",
+      "slug": "s3-replication-and-lifecycle",
+      "lesson_name": "实操：配置复制与生命周期规则",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "lifecycle-rule.json",
+        "s3-replication-permissions.json",
+        "s3-trust-policy.json",
+        "sample-upload.txt"
+      ],
+      "notes": "S3 跨区域复制（东京→新加坡）信任/权限策略模板、生命周期规则与全版本清理脚本。"
+    },
+    {
+      "lesson_code": "050",
+      "slug": "s3-enforce-kms-encryption",
+      "lesson_name": "实操：使用 KMS 强制加密",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "apply-bucket-policy.sh",
+        "cleanup.sh",
+        "s3-enforce-kms-encryption.json",
+        "sample-upload.txt",
+        "verify-uploads.sh"
+      ],
+      "notes": "S3 KMS 强制加密桶策略模板及应用/验证/清理脚本。"
+    },
+    {
+      "lesson_code": "051",
+      "slug": "s3-event-notifications",
+      "lesson_name": "实操：S3 事件通知",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "sample-upload.txt",
+        "sns-access-policy.json"
+      ],
+      "notes": "S3 事件通知（S3 → SNS → SQS 扇出）访问策略模板与清理脚本。"
+    },
+    {
+      "lesson_code": "058",
+      "slug": "cloudfront",
+      "lesson_name": "实操：CloudFront 缓存与行为设置",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "coffee.jpg",
+        "data-analysis.pdf",
+        "documents.pdf",
+        "donut.jpg",
+        "index.html",
+        "oac-bucket-policy-template.json",
+        "static-website-bucket-policy.json"
+      ],
+      "notes": "CloudFront 静态网站示例页与多媒体素材、桶策略/OAC 模板及清理脚本。"
+    },
+    {
+      "lesson_code": "063",
+      "slug": "cfn-create-and-update-stacks",
+      "lesson_name": "实操：创建与更新堆栈",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "1-ec2-base.yaml",
+        "2-ec2-update.yaml",
+        "README.md",
+        "cfn-cli-commands.sh",
+        "cleanup.sh"
+      ],
+      "notes": "CloudFormation 跨区域通用模板（SSM 动态获取 AL2023 AMI + t3.micro）、变更集示例与清理脚本。"
+    },
+    {
+      "lesson_code": "064",
+      "slug": "cli-nested-stack",
+      "lesson_name": "实操：CLI 创建嵌套堆栈",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "main.yaml",
+        "subnet-one.yaml",
+        "subnet-two.yaml",
+        "vpc.yaml"
+      ],
+      "notes": "CloudFormation 嵌套堆栈模板（VPC + 双子网 + 父模板）与 CLI 部署命令。"
+    },
+    {
+      "lesson_code": "066",
+      "slug": "complex-vpc-stack",
+      "lesson_name": "实操：复杂 VPC 堆栈",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "complex-vpc.yaml"
+      ],
+      "notes": "复杂 VPC CloudFormation 模板与 CLI 部署/清理命令。"
+    },
+    {
+      "lesson_code": "075",
+      "slug": "invoking-functions",
+      "lesson_name": "实操：调用函数",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "invoke-commands.sh",
+        "lambda_function.py",
+        "payload.json"
+      ],
+      "notes": "Lambda 同步/无载荷/异步三种调用 CLI 命令、测试载荷与清理脚本。"
+    },
+    {
+      "lesson_code": "076",
+      "slug": "lambda-event-source-mapping",
+      "lesson_name": "实操：创建事件源映射",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "lambda_function.py"
+      ],
+      "notes": "SQS → Lambda 事件源映射 Python 3.13 示例函数与 CLI 命令清单。"
+    },
+    {
+      "lesson_code": "078",
+      "slug": "using-versions-and-aliases",
+      "lesson_name": "实操：使用版本与别名",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "invoke-commands.sh",
+        "lambda_function.py",
+        "lambda_function_v1.py",
+        "lambda_function_v2.py"
+      ],
+      "notes": "Lambda 版本与别名（50/50 权重分流）三版函数代码、调用与清理脚本。"
+    },
+    {
+      "lesson_code": "080",
+      "slug": "using-environment-variables",
+      "lesson_name": "实操：使用环境变量",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "environment-variables.json",
+        "lambda_function.py",
+        "lambda_function_encrypted.py",
+        "test-event.json"
+      ],
+      "notes": "Lambda 明文/KMS 加密环境变量两版代码、配置清单与清理脚本。"
+    },
+    {
+      "lesson_code": "082",
+      "slug": "destinations-and-dlq",
+      "lesson_name": "实操：Destinations 与 DLQ",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "invoke-commands.sh",
+        "lambda_function.py",
+        "payload-failure.json",
+        "payload-success.json"
+      ],
+      "notes": "Lambda Destinations 与 SQS DLQ 示例函数、成功/失败载荷与清理脚本。"
+    },
+    {
+      "lesson_code": "089",
+      "slug": "run-sam-app-using-cloudshell",
+      "lesson_name": "实操：CloudShell 运行 SAM 应用",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup-commands.sh",
+        "hello_world/app.py",
+        "sam-commands.sh",
+        "template.yaml"
+      ],
+      "notes": "AWS SAM 应用模板、Lambda 处理器与 CloudShell 构建部署/清理脚本。"
+    },
+    {
+      "lesson_code": "090",
+      "slug": "serverless-application-repository",
+      "lesson_name": "实操：无服务器应用仓库",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "upload-me.txt"
+      ],
+      "notes": "SAR 公开示例应用测试文件与删栈/删桶清理脚本。"
+    },
+    {
+      "lesson_code": "095",
+      "slug": "create-dynamodb-tables",
+      "lesson_name": "实操：创建 DynamoDB 表练习",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "load-data.sh",
+        "orders-items.json"
+      ],
+      "notes": "DynamoDB Orders 演示表结构与测试数据集。"
+    },
+    {
+      "lesson_code": "100",
+      "slug": "dynamodb-scan-api",
+      "lesson_name": "实操：Scan API 查询",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "load-data.sh",
+        "orders-items.json",
+        "scan-commands.sh"
+      ],
+      "notes": "DynamoDB Scan API（分页、投影、过滤、并行扫描）命令与灌数脚本。"
+    },
+    {
+      "lesson_code": "101",
+      "slug": "dynamodb-query-api",
+      "lesson_name": "实操：Query API 查询",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "load-data.sh",
+        "orders-items.json",
+        "query-commands.sh"
+      ],
+      "notes": "DynamoDB Query API（含保留字转义）命令与灌数脚本。"
+    },
+    {
+      "lesson_code": "103",
+      "slug": "dynamodb-lsi-gsi",
+      "lesson_name": "实操：创建 LSI 与 GSI",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "load-data.sh",
+        "orders-index-items.json",
+        "query-index-commands.sh"
+      ],
+      "notes": "DynamoDB LSI 与 GSI 索引设计（OrdersIndexLab）及查询清理脚本。"
+    },
+    {
+      "lesson_code": "105",
+      "slug": "dynamodb-ttl",
+      "lesson_name": "实操：为项目添加 TTL",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "ttl_items.json"
+      ],
+      "notes": "DynamoDB TTL 测试数据生成与查询清理脚本。"
+    },
+    {
+      "lesson_code": "109",
+      "slug": "dynamodb-global-table",
+      "lesson_name": "实操：启用 Global Table",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "add_replica.py",
+        "cleanup.py",
+        "create-item-gbl-101.json",
+        "global-orders-items.json",
+        "reproduce.sh",
+        "setup_table.py",
+        "table-params.md"
+      ],
+      "notes": "DynamoDB Global Table（东京↔新加坡）建表、加副本与逆序清理脚本。"
+    },
+    {
+      "lesson_code": "113",
+      "slug": "sqs-queues",
+      "lesson_name": "实操：SQS 队列操作",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "sqs-cli-commands.sh"
+      ],
+      "notes": "SQS 标准队列/FIFO 队列/DLQ 操作 CLI 命令与清理脚本。"
+    },
+    {
+      "lesson_code": "116",
+      "slug": "simple-serverless-app",
+      "lesson_name": "实操：简单无服务器应用",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "lambda_function.py",
+        "test-message.json"
+      ],
+      "notes": "SNS → SQS → Lambda → CloudWatch Logs 无服务器扇出示例与清理脚本。"
+    },
+    {
+      "lesson_code": "118",
+      "slug": "step-functions",
+      "lesson_name": "实操：创建状态机",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "execution-input-approved.json",
+        "execution-input-rejected.json",
+        "state-machine.json"
+      ],
+      "notes": "Step Functions 最小 ASL 状态机定义、测试输入与清理脚本。"
+    },
+    {
+      "lesson_code": "120",
+      "slug": "eventbridge",
+      "lesson_name": "实操：创建事件总线与规则",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "event-pattern.json",
+        "test-event-detail.json",
+        "test-event.json"
+      ],
+      "notes": "EventBridge 自定义事件总线与规则模式、测试事件及清理脚本。"
+    },
+    {
+      "lesson_code": "124",
+      "slug": "lambda-api",
+      "lesson_name": "实操：Lambda 代理集成构建 API",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "curl-commands.sh",
+        "greeting-function.py",
+        "sample-responses.json"
+      ],
+      "notes": "API Gateway Lambda 代理集成 Python 3.13 示例函数、curl 测试与清理脚本。"
+    },
+    {
+      "lesson_code": "126",
+      "slug": "api-caching-throttling",
+      "lesson_name": "实操：配置缓存与限流",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cache-demo-function.py",
+        "cleanup.sh",
+        "curl-cache-check.sh",
+        "curl-throttle-loop.sh",
+        "prep-demo-api.py",
+        "sample-cache-response.json"
+      ],
+      "notes": "API Gateway 阶段缓存与限流验证脚本、演示函数及清理脚本。"
+    },
+    {
+      "lesson_code": "128",
+      "slug": "api-usage-plans-keys",
+      "lesson_name": "实操：使用计划与 API 密钥",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "prep-demo-api.py",
+        "sample-usage-plan.json",
+        "usage-call-example.sh",
+        "usage-demo-function.py"
+      ],
+      "notes": "API Gateway 使用计划与 API 密钥验证脚本、参数样例及清理脚本。"
+    },
+    {
+      "lesson_code": "129",
+      "slug": "api-lambda-dynamodb",
+      "lesson_name": "实操：API+Lambda+DynamoDB 微服务",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "lambda-apigateway-policy.json",
+        "microservice-function.py",
+        "test-create-event-1.json",
+        "test-create-event-2.json",
+        "test-echo-event.json",
+        "test-list-event.json",
+        "test-update-event.json"
+      ],
+      "notes": "API Gateway + Lambda + DynamoDB 微服务（最小权限 IAM + 测试事件）与清理脚本。"
+    },
+    {
+      "lesson_code": "139",
+      "slug": "ecs-ec2-cluster",
+      "lesson_name": "实操：EC2 启动类型创建 ECS 集群",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "ecs-instance-register.sh"
+      ],
+      "notes": "EC2 启动类型创建 ECS 集群参数清单与清理脚本。"
+    },
+    {
+      "lesson_code": "140",
+      "slug": "alb-task-and-service",
+      "lesson_name": "实操：ALB 启动任务与服务",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "taskdef.json"
+      ],
+      "notes": "ECS ALB 启动任务与服务定义 JSON 及 CLI 命令清单。"
+    },
+    {
+      "lesson_code": "142",
+      "slug": "fargate-cicd-part1",
+      "lesson_name": "实操：Fargate 蓝绿 CI-CD 流水线（一）",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "Dockerfile",
+        "README.md",
+        "build-push.sh",
+        "commands.sh",
+        "ecr-push-policy.json",
+        "index-v2.html",
+        "index.html"
+      ],
+      "notes": "Fargate 蓝绿 CI/CD（一）：ECR 仓库、构建机与 v1 镜像推送素材。"
+    },
+    {
+      "lesson_code": "143",
+      "slug": "fargate-cicd-part2",
+      "lesson_name": "实操：Fargate 蓝绿 CI-CD 流水线（二）",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "render_inputs.py",
+        "taskdef.json"
+      ],
+      "notes": "Fargate 蓝绿 CI/CD（二）：任务定义、双目标组与双监听器 ALB 配置素材。"
+    },
+    {
+      "lesson_code": "144",
+      "slug": "fargate-cicd-part3",
+      "lesson_name": "实操：Fargate 蓝绿 CI-CD 流水线（三）",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "create-service.json",
+        "render_inputs.py"
+      ],
+      "notes": "Fargate 蓝绿 CI/CD（三）：Fargate 集群与 CODE_DEPLOY 服务模板。"
+    },
+    {
+      "lesson_code": "146",
+      "slug": "aws-copilot",
+      "lesson_name": "实操：AWS Copilot",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "Dockerfile",
+        "README.md",
+        "commands.sh",
+        "index.html",
+        "manifest.yml"
+      ],
+      "notes": "AWS Copilot Dockerfile、示例网页、manifest.yml 与 CLI 命令清单。"
+    },
+    {
+      "lesson_code": "150",
+      "slug": "git-and-github",
+      "lesson_name": "实操：Git 与 GitHub",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "git-commands.md",
+        "setup_git_credentials.sh"
+      ],
+      "notes": "Git 基础命令速查与 GitHub 仓库协作示例脚本。"
+    },
+    {
+      "lesson_code": "152",
+      "slug": "create-pipeline-and-app",
+      "lesson_name": "实操：创建流水线与应用",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "index.html"
+      ],
+      "notes": "CodePipeline 静态网站流水线示例网页与命令清单。"
+    },
+    {
+      "lesson_code": "154",
+      "slug": "add-build-stage",
+      "lesson_name": "实操：添加构建阶段",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "buildspec.yml",
+        "commands.sh",
+        "index-v2.html",
+        "production.txt"
+      ],
+      "notes": "CodeBuild buildspec.yml、v2 页面与流水线构建/清理命令。"
+    },
+    {
+      "lesson_code": "156",
+      "slug": "fargate-cicd-part4",
+      "lesson_name": "实操：Fargate 蓝绿 CI-CD 流水线（四）",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "appspec.yaml",
+        "buildspec.yml",
+        "commands.sh",
+        "render_inputs.py",
+        "taskdef-pipeline.json"
+      ],
+      "notes": "Fargate 蓝绿 CI/CD（四）：CodeDeploy 与 CodePipeline 首次蓝绿部署配置。"
+    },
+    {
+      "lesson_code": "157",
+      "slug": "fargate-cicd-part5",
+      "lesson_name": "实操：Fargate 蓝绿 CI-CD 流水线（五）",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "Dockerfile",
+        "README.md",
+        "build-push.sh",
+        "commands.sh",
+        "index-v2.html",
+        "index.html"
+      ],
+      "notes": "Fargate 蓝绿 CI/CD（五）：v2 发布切换与全套资源逆序清理脚本。"
+    },
+    {
+      "lesson_code": "163",
+      "slug": "create-rds-database",
+      "lesson_name": "实操：创建 RDS 数据库",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "commands.sh",
+        "create-db.sh"
+      ],
+      "notes": "Amazon RDS 数据库 CLI 建库参考、参数说明与清理脚本。"
+    },
+    {
+      "lesson_code": "167",
+      "slug": "rds-encrypted-copy",
+      "lesson_name": "实操：创建 RDS 加密副本",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "copy-encrypted-snapshot.sh"
+      ],
+      "notes": "Amazon RDS 快照加密复制与清理脚本。"
+    },
+    {
+      "lesson_code": "180",
+      "slug": "review-cloudwatch-logs",
+      "lesson_name": "实操：查看 CloudWatch Logs",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "insights-queries.md",
+        "setup-sample-logs.sh"
+      ],
+      "notes": "CloudWatch Logs 演示日志组初始化脚本与 Logs Insights 查询语句。"
+    },
+    {
+      "lesson_code": "183",
+      "slug": "create-cloudtrail-trail",
+      "lesson_name": "实操：创建 CloudTrail 跟踪",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "trail-params.md"
+      ],
+      "notes": "CloudTrail 演示跟踪参数清单与清理脚本。"
+    },
+    {
+      "lesson_code": "185",
+      "slug": "create-custom-kms-keys",
+      "lesson_name": "实操：创建自定义 KMS 密钥",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "kms-key-policy-example.json",
+        "kms-params.md"
+      ],
+      "notes": "KMS 自定义密钥策略脱敏模板、参数清单与清理脚本。"
+    },
+    {
+      "lesson_code": "191",
+      "slug": "working-with-secrets",
+      "lesson_name": "实操：密钥管理",
+      "code_needed": true,
+      "sync_policy": "self_authored_2026",
+      "status": "已完成-自研2026版",
+      "files": [
+        "README.md",
+        "cleanup.sh",
+        "sample-secret.json",
+        "secrets-cli-commands.sh"
+      ],
+      "notes": "Secrets Manager CLI 演示命令、占位测试密钥 JSON 与强制清理脚本。"
+    }
+  ]
+}

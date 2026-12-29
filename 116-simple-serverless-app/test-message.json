@@ -1,0 +1,4 @@
+{
+  "Subject": "my-serverless-app",
+  "Message": "Sending a message from SNS"
+}

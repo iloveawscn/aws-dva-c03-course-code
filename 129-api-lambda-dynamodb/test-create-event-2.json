@@ -1,0 +1,10 @@
+{
+  "operation": "create",
+  "tableName": "lambda-apigateway",
+  "payload": {
+    "Item": {
+      "id": "item-1002",
+      "number": 10
+    }
+  }
+}

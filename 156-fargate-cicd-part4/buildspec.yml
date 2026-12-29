@@ -1,0 +1,18 @@
+# OPTIONAL reference only. This lab's CodePipeline intentionally skips the build stage
+# because images are built on the build host and pushed to ECR.
+# If you later build images inside CodeBuild instead, enable privileged mode
+# (privilegedMode: true) on the CodeBuild project and provide IMAGE_TAG.
+version: 0.2
+phases:
+  pre_build:
+    commands:
+      - echo "Logging in to Amazon ECR..."
+      - aws ecr get-login-password --region "$AWS_DEFAULT_REGION" | docker login --username AWS --password-stdin "<ACCOUNT_ID>.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com"
+  build:
+    commands:
+      - echo "Building the Docker image..."
+      - docker build -t "<ACCOUNT_ID>.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/hol-fg-nginx:${IMAGE_TAG:-latest}" .
+  post_build:
+    commands:
+      - echo "Pushing the Docker image..."
+      - docker push "<ACCOUNT_ID>.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/hol-fg-nginx:${IMAGE_TAG:-latest}"

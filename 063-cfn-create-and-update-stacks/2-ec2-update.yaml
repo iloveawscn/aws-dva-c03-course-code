@@ -1,0 +1,62 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: HOL demo update stack - keep existing resources, add HTTPS ingress and Environment tag for in-place update
+
+Parameters:
+  LatestAmiId:
+    Type: 'AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>'
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64
+    Description: Latest Amazon Linux 2023 AMI ID resolved by region from SSM public parameter
+
+Resources:
+  InstanceSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Allow SSH access for HOL demo
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 22
+          ToPort: 22
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+      Tags:
+        - Key: Name
+          Value: hol-cfn-demo-sg
+        - Key: Environment
+          Value: dev
+
+  MyInstance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId:
+        Ref: LatestAmiId
+      InstanceType: t3.micro
+      SecurityGroupIds:
+        - Ref: InstanceSecurityGroup
+      Tags:
+        - Key: Name
+          Value: hol-cfn-demo-instance
+        - Key: Environment
+          Value: dev
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          echo "hol-cfn-demo ready" > /var/tmp/hol-cfn-demo.txt
+
+Outputs:
+  InstanceId:
+    Description: EC2 instance ID
+    Value:
+      Ref: MyInstance
+  PublicIp:
+    Description: Public IPv4 address of the instance
+    Value:
+      Fn::GetAtt:
+        - MyInstance
+        - PublicIp
+  SecurityGroupId:
+    Description: Security group ID
+    Value:
+      Ref: InstanceSecurityGroup
